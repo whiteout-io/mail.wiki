@@ -80,6 +80,6 @@ Note that our application contains [several open source libraries](https://githu
 
 ### Where do I report bugs and feedback?
 
-Please send us your comments and ideas. We want to hear from you. Please send to [support@whiteout.io](mailto:support@whiteout.io).
+Please send us your comments and ideas. We want to hear from you. Please send to [support@whiteout.io](mailto:support@whiteout.io?subject=Whiteout%20Product%20Feedback).
 
 You can see a list of known problems [here](https://github.com/whiteout-io/mail-html5/issues).
