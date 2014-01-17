@@ -76,7 +76,7 @@ The app uses IMAP to communicate with a wide variety of email servers. For the T
 
 No. The Whiteout Secure Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
 
-Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#license). The work that we contribute to these libraries is of course available under the license of the specific library.
+Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#third-party-libraries). The work that we contribute to these libraries is of course available under the license of the specific library.
 
 ### Where do I report bugs and feedback?
 
