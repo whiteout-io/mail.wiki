@@ -6,7 +6,7 @@ Whiteout provides genuine end-to-end encryption. When you compose a message the 
 
 ### What exactly is encrypted?
 
-The Whiteout Secure Mail app encrypts your message body and all attachments. We do not encrypt metadata, especially sender and recipient name and address, and the subject line. This is not part of the OpenPGP standard that our application implements.
+The Whiteout Mail app encrypts your message body and all attachments. We do not encrypt metadata, especially sender and recipient name and address, and the subject line. This is not part of the OpenPGP standard that our application implements.
 
 We plan to support new standards for secure email that also encrypt metadata in the future.
 
@@ -16,7 +16,7 @@ The encryption is based on the OpenPGP standard and uses well-known and widely a
 
 ### Is browser-based security really possible?
 
-The Whiteout Secure Mail app runs on your computer, not on a server. It is deployed to your computer as a fully packaged application, in the case of the Chrome browser as a [Chrome Packaged App](https://developer.chrome.com/apps/about_apps.html).
+The Whiteout Mail app runs on your computer, not on a server. It is deployed to your computer as a fully packaged application, in the case of the Chrome browser as a [Chrome Packaged App](https://developer.chrome.com/apps/about_apps.html).
 
 ### How do I know that this is secure?
 
@@ -24,19 +24,19 @@ We have specifically based our design on the OpenPGP standard, which is well und
 
 We have specifically not implemented any proprietary encryption or key management algorithms. We are continuously working with noted security experts who advise us on architecture and implementation of our software.
 
-All encryption and decryption takes place on your computer in the Whiteout Secure Mail app. The source code for the complete application is published [here](https://github.com/whiteout-io/mail-html5) for inspection and review by the international security community.
+All encryption and decryption takes place on your computer in the Whiteout Mail app. The source code for the complete application is published [here](https://github.com/whiteout-io/mail-html5) for inspection and review by the international security community.
 
 ## Keys and Passphrases
 
 ### Where is my keypair stored and why can I export it?
 
-Your keypair is stored locally on your computer. It is encrypted with your passphrase. You can export the keypair to a safe location of your choice (e.g. a USB flash drive) in order to install the Whiteout Secure Mail app on another computer.
+Your keypair is stored locally on your computer. It is encrypted with your passphrase. You can export the keypair to a safe location of your choice (e.g. a USB flash drive) in order to install the Whiteout Mail app on another computer.
 
 ### Can I change my passphrase?
 
 Unfortunately you can not change your passphrase at this time. This capability will come in a future release.
 
-### How to do I use Whiteout Secure Mail on a new computer?
+### How to do I use Whiteout Mail on a new computer?
 
 When you install the app on a new computer it will know that there is a keypair for your email address and you can import your keypair.
 
@@ -66,15 +66,15 @@ We support the stable version of Chrome running on Windows, Mac OS X, and on Chr
 
 ### Which mobile platforms will you support and when?
 
-We are working on packaging the Whiteout Secure Mail app for the popular mobile platforms. Expect to hear more in the near future.
+We are working on packaging the Whiteout Mail app for the popular mobile platforms. Expect to hear more in the near future.
 
-### Do I have to have a Gmail account to use Whiteout Secure Mail?
+### Do I have to have a Gmail account to use Whiteout Mail?
 
 The app uses IMAP to communicate with a wide variety of email servers. For the Technology Preview we only support Gmail and Google Apps for Business but support for additional IMAP providers is coming soon.
 
 ### Is this an open source project?
 
-No. The Whiteout Secure Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
+No. The Whiteout Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
 
 Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#third-party-libraries). The work that we contribute to these libraries is of course available under the license of the specific library.
 
