@@ -74,7 +74,7 @@ The app uses IMAP to communicate with a wide variety of email servers. For the T
 
 ### I can only see whiteout mails but not any other emails in my folders. What's wrong?
 
-During the technology preview you will only be able to see emails with the [whiteout] tag in the email's subject. We will remove this resctriction and enable viewing of all emails (encrypted as well as unencrypted) soon.
+During the technology preview you will only be able to see emails with the [whiteout] tag in the email's subject. We will remove this restriction and enable viewing of all emails (encrypted and cleartext) soon.
 
 ### Is this an open source project?
 
