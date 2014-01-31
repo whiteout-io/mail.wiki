@@ -72,6 +72,10 @@ We are working on packaging the Whiteout Mail app for the popular mobile platfor
 
 The app uses IMAP to communicate with a wide variety of email servers. For the Technology Preview we only support Gmail and Google Apps for Business but support for additional IMAP providers is coming soon.
 
+### I can only see whiteout mails but not any other emails in my folders. What's wrong?
+
+During the technology preview you will only be able to see emails with the [whiteout] tag in the email's subject. We will remove this resctriction and enable viewing of all emails (encrypted as well as unencrypted) soon.
+
 ### Is this an open source project?
 
 No. The Whiteout Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
