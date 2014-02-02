@@ -1,3 +1,9 @@
+## Where do I report bugs and give feedback?
+
+Please send us your comments and ideas. We want to hear from you. Please send to [support@whiteout.io](mailto:support@whiteout.io?subject=Whiteout%20Product%20Feedback).
+
+You can see a list of known problems [here](https://github.com/whiteout-io/mail-html5/issues).
+
 ## Encryption and Security
 
 ### Where are the data encrypted and decrypted?
@@ -81,9 +87,3 @@ During the technology preview you will only be able to see emails with the [whit
 No. The Whiteout Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
 
 Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#third-party-libraries). The work that we contribute to these libraries is of course available under the license of the specific library.
-
-### Where do I report bugs and feedback?
-
-Please send us your comments and ideas. We want to hear from you. Please send to [support@whiteout.io](mailto:support@whiteout.io?subject=Whiteout%20Product%20Feedback).
-
-You can see a list of known problems [here](https://github.com/whiteout-io/mail-html5/issues).
