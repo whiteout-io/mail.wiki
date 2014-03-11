@@ -52,14 +52,6 @@ When you install the app on a new computer it will know that there is a keypair 
 
 It isn’t. This is standard OpenPGP with the cryptography provided by the OpenPGP.js library used in many products and projects. Our development is focused on packaging this technology in an application that is very easy to use and that runs on desktop computers, tablets, and smartphones.
 
-### I already have a PGP keypair. Can I use it?
-
-The technology preview does not support this feature. This capability will come in a future release.
-
-### Some of my friends already use PGP. What can I do?
-
-The technology preview works only with our own public key server. Future releases will offer functionality to import keys from external users.
-
 ## Status and Roadmap
 
 ### Is it safe to use for critical content?
@@ -77,10 +69,6 @@ We are working on packaging the Whiteout Mail app for the popular mobile platfor
 ### Do I have to have a Gmail account to use Whiteout Mail?
 
 The app uses IMAP to communicate with a wide variety of email servers. For the Technology Preview we only support Gmail and Google Apps for Business but support for additional IMAP providers is coming soon.
-
-### I can only see whiteout mails but not any other emails in my folders. What's wrong?
-
-During the technology preview you will only be able to see emails with the [whiteout] tag in the email's subject. We will remove this restriction and enable viewing of all emails (encrypted and cleartext) soon.
 
 ### Is this an open source project?
 
