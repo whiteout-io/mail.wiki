@@ -38,10 +38,6 @@ All encryption and decryption takes place on your computer in the Whiteout Mail 
 
 Your keypair is stored locally on your computer. It is encrypted with your passphrase. You can export the keypair to a safe location of your choice (e.g. a USB flash drive) in order to install the Whiteout Mail app on another computer.
 
-### Can I change my passphrase?
-
-Unfortunately you can not change your passphrase at this time. This capability will come in a future release.
-
 ### How to do I use Whiteout Mail on a new computer?
 
 When you install the app on a new computer it will know that there is a keypair for your email address and you can import your keypair.
