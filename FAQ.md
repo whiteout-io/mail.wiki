@@ -38,9 +38,30 @@ All encryption and decryption takes place on your computer in the Whiteout Mail 
 
 Your keypair is stored locally on your computer. It is encrypted with your passphrase. You can export the keypair to a safe location of your choice (e.g. a USB flash drive) in order to install the Whiteout Mail app on another computer.
 
-### How to do I use Whiteout Mail on a new computer?
+### Can I change my passphrase?
+
+Yes, you can change the passphrase any time you like.
+
+### How do I use Whiteout Mail on a new computer?
 
 When you install the app on a new computer it will know that there is a keypair for your email address and you can import your keypair.
+
+### I forgot my passphrase and/or lost my private key. What do I do now?
+
+If you forgot your passphrase, we can reset your key. Please contact us via [support@whiteout.io](mailto:support@whiteout.io?subject=Whiteout%20Key%20Revocation%20Request). The process is as follows:
+
+1. You send us an email with the address for which you want to reset the key, ideally from the address itself.
+2. We will send an email to the address you provided informing you about an attempt to reset your key.
+3. You confirm the key reset by answer the email from step 2. This way we can be reasonably sure that you are indeed the originator of the request to reset the key and the owner of the email account.
+4. You will receive a confirmation email as soon as the key has been reset. Please reinstall the application and generate a new key or import an existing key pair.
+
+If you exchanged emails with *other Whiteout Mail users* prior to the key reset, please tell *them* to complete the following steps:
+
+1. Open the app
+2. Go to the "contacts" menu on the left
+3. Click the "x" to the right of the email address for which we just reset the key.
+
+You will then be able to read new emails from this contact. As-of now they will not be notified about your updated key and you may not be able to decrypt their emails. The fact that you may not be able to read some of the new emails is due to a feature we haven't yet had the time to implement called "Key Revocation". Possible solutions far reaching implications for both your and the recipient's privacy and we haven't yet found a definitive answer, but we're working hard to crack this challenge.
 
 ## PGP
 
