@@ -73,7 +73,7 @@ It isn’t. This is standard OpenPGP with the cryptography provided by the OpenP
 
 ### Is it safe to use for critical content?
 
-At this time this is “alpha” quality. Yes, we have been using it ourselves for a while and everything seems to work and, yes, we have done multiple security audits. But for the time being you may want to think twice before using it for really sensitive content.
+At this time this is “beta” quality. Yes, we have been using it ourselves for a while and everything seems to work and, yes, we have done multiple security audits. But for the time being you may want to think twice before using it for really sensitive content.
 
 ### Which desktop operating systems and browser platforms will you support and when?
 
@@ -83,12 +83,14 @@ We support the stable version of Chrome running on Windows, Mac OS X, and on Chr
 
 We are working on packaging the Whiteout Mail app for the popular mobile platforms. Expect to hear more in the near future.
 
-### Do I have to have a Gmail account to use Whiteout Mail?
-
-The app uses IMAP to communicate with a wide variety of email servers. For the Technology Preview we only support Gmail and Google Apps for Business but support for additional IMAP providers is coming soon.
-
 ### Is this an open source project?
 
 No. The Whiteout Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
 
 Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#third-party-libraries). The work that we contribute to these libraries is of course available under the license of the specific library.
+
+## What does "The SSL certificate for the mail server (...) changed" mean?
+
+SSL provides is security layer to protect your data on the wire on top of PGP email encryption, very similar to how your web traffic is secured on the wire when visiting websites with http**s**. When you log in for the first time, the app remembers the identity of the server. If the identity of the server changes, the app alerts you. There may be legimitate and illegitimate reasons for this. Legitimate reasons could be a security breach at the provider and forcing him to renew all the SSL certificates, or a change in the provider's technical infrastructure. Illegitimate reasons may be someone trying a [Man-in-the-middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack), e.g. a criminal third-party or a nation-state adversary. When this error dialog pops up, the app refused to connect to IMAP/SMTP. 
+
+If you are on a trusted network and/or trust the mail provider with the certificate update, go right ahead, and the app will reconnect with the new information about the mail server identity.
