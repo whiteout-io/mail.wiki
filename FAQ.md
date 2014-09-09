@@ -70,19 +70,13 @@ We support the stable version of Chrome running on Windows, Mac OS X, and on Chr
 
 We are working on packaging the Whiteout Mail app for the popular mobile platforms. Expect to hear more in the near future.
 
-### Is this an open source project?
-
-No. The Whiteout Mail application is not available under any open source license. We do, however, publish our source code for community inspection and review.
-
-Note that our application contains [several open source libraries](https://github.com/whiteout-io/mail-html5#third-party-libraries). The work that we contribute to these libraries is of course available under the license of the specific library.
-
 ## What does "The SSL certificate for the mail server (...) changed" mean?
 
 SSL provides is security layer to protect your data on the wire on top of PGP email encryption, very similar to how your web traffic is secured on the wire when visiting websites with https. When you log in for the first time, the app remembers the identity of the server. If the identity of the server changes, the app alerts you. There may be legitimate and illegitimate reasons for this. Legitimate reasons could be that the provider's certificates have expired, forcing him to renew all certificates, or a change in the provider's technical infrastructure. Illegitimate reasons may be someone trying a [Man-in-the-middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack), e.g. a criminal third-party or a nation-state adversary. When this error dialog pops up, the app refused to connect to IMAP/SMTP. 
 
 If you are on a trusted network and/or trust the mail provider with the certificate update, go right ahead, and the app will reconnect with the new information about the mail server identity.
 
-## I want to use Whiteout Mail with my self-hosted server. Is that possible?
+## I want to use Whiteout Mail with my own mail server. Is that possible?
 
 Yes, you can. In order to make things run as smoothly as possible, please make sure your IMAP and SMTP server stick to the respective protocol. Also, there are some IMAP extensions you can use that help in many ways:
 * [IDLE](http://tools.ietf.org/html/rfc2177) helps us to keep track of what is happening on the server. Defaults to polling.
