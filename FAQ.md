@@ -70,13 +70,15 @@ We support the stable version of Chrome running on Windows, Mac OS X, and on Chr
 
 We are working on packaging the Whiteout Mail app for the popular mobile platforms. Expect to hear more in the near future.
 
-## What does "The SSL certificate for the mail server (...) changed" mean?
+## Troubleshooting
+
+### What does "The SSL certificate for the mail server (...) changed" mean?
 
 SSL provides is security layer to protect your data on the wire on top of PGP email encryption, very similar to how your web traffic is secured on the wire when visiting websites with https. When you log in for the first time, the app remembers the identity of the server. If the identity of the server changes, the app alerts you. There may be legitimate and illegitimate reasons for this. Legitimate reasons could be that the provider's certificates have expired, forcing him to renew all certificates, or a change in the provider's technical infrastructure. Illegitimate reasons may be someone trying a [Man-in-the-middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack), e.g. a criminal third-party or a nation-state adversary. When this error dialog pops up, the app refused to connect to IMAP/SMTP. 
 
 If you are on a trusted network and/or trust the mail provider with the certificate update, go right ahead, and the app will reconnect with the new information about the mail server identity.
 
-## I want to use Whiteout Mail with my own mail server. Is that possible?
+### I want to use Whiteout Mail with my own mail server. Is that possible?
 
 Yes, you can. In order to make things run as smoothly as possible, please make sure your IMAP and SMTP server stick to the respective protocol. Also, there are some IMAP extensions you can use that help in many ways:
 * [IDLE](http://tools.ietf.org/html/rfc2177) helps us to keep track of what is happening on the server. Defaults to polling.
@@ -88,3 +90,4 @@ Yes, you can. In order to make things run as smoothly as possible, please make s
 * [UIDPLUS](http://tools.ietf.org/html/rfc4315)
 
 If those extensions are not present, the app will still work, but the extensions are meant to fix shortcomings of the original protocol so that we can work with your server in a more robust and effective way. On the handling of TLS with a self-hosted server (probably with a self-signed certificate), refer to the preceding paragraph.
+
