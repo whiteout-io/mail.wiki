@@ -72,9 +72,44 @@ We are working on packaging the Whiteout Mail app for the popular mobile platfor
 
 ## Troubleshooting
 
-### What does "The SSL certificate for the mail server (...) changed" mean?
+When you set up an account with Whiteout Mail, we are running a series of tests to determine whether we can talk to your IMAP/SMTP server.
 
-SSL provides is security layer to protect your data on the wire on top of PGP email encryption, very similar to how your web traffic is secured on the wire when visiting websites with https. When you log in for the first time, the app remembers the identity of the server. If the identity of the server changes, the app alerts you. There may be legitimate and illegitimate reasons for this. Legitimate reasons could be that the provider's certificates have expired, forcing him to renew all certificates, or a change in the provider's technical infrastructure. Illegitimate reasons may be someone trying a [Man-in-the-middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack), e.g. a criminal third-party or a nation-state adversary. When this error dialog pops up, the app refused to connect to IMAP/SMTP. 
+### What does "It appears that you are offline. Please retry when you are online." mean?
+
+You've seen this error when you tried to set up Whiteout Mail despite being offline. We need to check your credentials at this point by trying to log in to your IMAP/SMTP server, so we need a working connection to the Internet.
+
+### What does "We could not establish a connection to (...). Please check the server settings!" mean?
+
+This error occurrs when we can't talk to the server you have specified in the settings. There may be a multitude of reasons for this. The most popular ones are:
+
+* The server settings are incorrect. Please re-check the host and port.
+* You are behind a (corporate) firewall that is configured to block certain types of connections. In this case, please talk to your network administrator.
+* The server is in a private network that is not accessible from the Internet.
+* Local host configuration (`/etc/hosts` or `c:\windows\system32\drivers\etc\hosts`) instead of a DNS name or IP address does not work.
+
+Please make sure that the server is accessible from your network.
+
+### What does "We could not establish a connection to (...) within (...) ms." mean?
+
+This happens when the server is in principle accessible, but we can't establish a connection within a certain amount of time. In this case, you have probably selected **TLS** encryption mode, but the server does not support it.
+
+### What does "Your credentials for (...) were rejected." mean?
+
+The server has reject your login attempt. As the error message says, please check your username and password. Depending on which server you are trying to connect to, the provider might also reject connection attempts based on your location.
+
+### TLS and SSL
+
+Transport Layer Security (TLS) and its predecessor, Secure Sockets Layer (SSL), protect your data on the wire on top of PGP email encryption, very similar to how your web traffic is secured on the wire when visiting websites with http**s**. The TLS protocol allows applications to communicate across a network in a way designed to prevent attacks like eavesdropping, tampering, and message forgery. TLS provides endpoint authentication and communications confidentiality over the Internet using cryptography. When TLS is used correctly, the identity of the server is ensured so that Whiteout Mail can be sure with whom it is communicating.
+
+#### What does "A connection to (...) was rejected because the TLS certificate is invalid." mean?
+
+This means that the identity of the server could not be verified. In most cases this is due to an invalid certificate. Please make sure that your certificate conforms to the following guidelines:
+* Your certificate is signed by a Certification Autority that is trusted by the platform you're on. Support for self-signed certificates will be dropped.
+* Please make sure that your hostname is included in the Common Name or Subject Alternative Names or covered by the wildcard you're using.
+
+#### What does "The SSL certificate for the mail server (...) changed" mean?
+
+When you log in for the first time, the app remembers the identity of the server. If the identity of the server changes, the app alerts you. There may be legitimate and illegitimate reasons for this. Legitimate reasons could be that the provider's certificates have expired, forcing him to renew all certificates, or a change in the provider's technical infrastructure. Illegitimate reasons may be someone trying a [Man-in-the-middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack), e.g. a criminal third-party or a nation-state adversary. When this error dialog pops up, the app refused to connect to IMAP/SMTP. 
 
 If you are on a trusted network and/or trust the mail provider with the certificate update, go right ahead, and the app will reconnect with the new information about the mail server identity.
 
@@ -89,5 +124,4 @@ Yes, you can. In order to make things run as smoothly as possible, please make s
 * [ID](http://tools.ietf.org/html/rfc2971)
 * [UIDPLUS](http://tools.ietf.org/html/rfc4315)
 
-If those extensions are not present, the app will still work, but the extensions are meant to fix shortcomings of the original protocol so that we can work with your server in a more robust and effective way. On the handling of TLS with a self-hosted server (probably with a self-signed certificate), refer to the preceding paragraph.
-
+If those extensions are not present, the app will still work, but the extensions are meant to fix shortcomings of the original protocol so that we can work with your server in a more robust and effective way. On the handling of TLS with a self-hosted server, refer to the preceding paragraph.
