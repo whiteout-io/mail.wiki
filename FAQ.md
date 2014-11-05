@@ -140,4 +140,4 @@ This service includes the components required to store and serve public keys to 
 
 ### AWS Security
 
-We chose AWS because they provide best in class security. This way we are able to stand on the shoulders of giants and provide our users the same level of expertise and operational security as Amazon. You can read more about AWS security [here](http://aws.amazon.com/security/).
+We chose AWS because they provide best in class security. This way we are able to  provide our users the same level of operational security and availability as Amazon and their thousands of cloud customers. You can read more about AWS security [here](http://aws.amazon.com/security/).
