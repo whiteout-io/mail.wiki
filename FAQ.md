@@ -125,3 +125,19 @@ Yes, you can. In order to make things run as smoothly as possible, please make s
 * [UIDPLUS](http://tools.ietf.org/html/rfc4315)
 
 If those extensions are not present, the app will still work, but the extensions are meant to fix shortcomings of the original protocol so that we can work with your server in a more robust and effective way. On the handling of TLS with a self-hosted server, refer to the preceding paragraph.
+
+## Whiteout Server Location
+
+We run several servers to provide users with a fully managed solution stack. These servers are split up into several services:
+
+### Whiteout Mailbox
+
+This service includes all of the servers required to run our managed webmail client, our IMAP/SMTP backend, as well as the mail store in which the messages for your wmail.io account are stored. These servers are located in Frankfurt, Germany and the infrastructure provider of choice is Amazon Web Services (AWS).
+
+### Whiteout Public Key Server
+
+This service includes the components required to store and serve public keys to all Whiteout Mail users. These servers are currently located in the Ireland region of AWS, but we are planning to move them to Frankfurt as soon as possible, so that all our managed services are located in Germany. 
+
+### AWS security
+
+We chose AWS because they provide best in class security. This way we are able to stand on the shoulders of giants and provide our users the same level of expertise and operational security as Amazon. You can read more about AWS security [here](http://aws.amazon.com/security/).
