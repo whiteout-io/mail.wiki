@@ -138,6 +138,6 @@ This service includes all of the servers required to run our managed webmail cli
 
 This service includes the components required to store and serve public keys to all Whiteout Mail users. These servers are currently located in the Ireland region of AWS, but we are planning to move them to Frankfurt as soon as possible, so that all our managed services are located in Germany. 
 
-### AWS security
+### AWS Security
 
 We chose AWS because they provide best in class security. This way we are able to stand on the shoulders of giants and provide our users the same level of expertise and operational security as Amazon. You can read more about AWS security [here](http://aws.amazon.com/security/).
