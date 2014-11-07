@@ -6,9 +6,9 @@ You can see a list of known problems [here](https://github.com/whiteout-io/mail-
 
 ## Encryption and Security
 
-### Where are the data encrypted and decrypted?
+### Where is the data encrypted and decrypted?
 
-Whiteout provides genuine end-to-end encryption. When you compose a message the data are encrypted with your private key before they leave your computer. We do not have this key and can not read your messages.
+Whiteout provides genuine end-to-end encryption. When you compose a message the data is encrypted with your private key before they leave your computer. We do not have this key and can not read your messages.
 
 ### What exactly is encrypted?
 
@@ -24,7 +24,7 @@ The encryption is based on the OpenPGP standard and uses well-known and widely a
 
 The recommended way to use Whiteout is to install the Whiteout Mail app on your computer. It is deployed to your computer as a signed packaged application, in the case of the Chrome browser as a [Chrome Packaged App](https://developer.chrome.com/apps/about_apps.html).
 
-The application can also be used in the browser as a webmail client. **Note that this mode of operation does not protect users against active attacks from Whiteout Networks, e.g. should we receive a subpoena for a specific user. But it will protect users against passive attacks, like dragnet surveillance and wiretapping of government agencies.**
+For more convenience, the application can also be used in the browser as a webmail client. **Note that this mode of operation does not protect users against active attacks from Whiteout Networks, e.g. should we receive a subpoena for a specific user. But it will protect users against passive attacks, like dragnet surveillance and wiretapping of government agencies.**
 
 We think it's important that users are able to make an informed decision about how much convenience they want to give up for security. If you're a concerned citizen and don't want too much hassle to protect your email privacy, this might be the right mode for you. Just open your favorite web browser and navigate to [mail.whiteout.io](https://mail.whiteout.io).
 
@@ -68,11 +68,11 @@ At this time this is “beta” quality. Yes, we have been using it ourselves fo
 
 ### Which desktop operating systems and browser platforms will you support and when?
 
-We support the stable version of Chrome running on Windows, Mac OS X, and on Chromebooks. Additional browsers are planned for the future.
+We support the stable version of Chrome running on Windows, Mac OS X, Android, and on Chromebooks. We also support Safari, Firefox and IE 11. But Chrome is definitely recommended since it's the first browser to offer native WebCrypto apis.
 
 ### Which mobile platforms will you support and when?
 
-We are working on packaging the Whiteout Mail app for the popular mobile platforms. Expect to hear more in the near future.
+We are working on packaging the Whiteout Mail app for the popular mobile platforms including Android, iOS, Windows Phone, Windows Tablets and Firefox OS.
 
 ## Troubleshooting
 
