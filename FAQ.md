@@ -14,7 +14,7 @@ Whiteout provides genuine end-to-end encryption. When you compose a message the 
 
 The Whiteout Mail app encrypts your message body and all attachments. We do not encrypt metadata, especially sender and recipient name and address, and the subject line. This is not part of the OpenPGP standard that our application implements.
 
-We plan to support new standards for secure email that also encrypt metadata in the future.
+When signing in to an email account, the client creates a TLS connection to the mail server to protect your password and messages in transit. In case you're using the webmail client, this data is encrypted end-to-end using JavaScript crypto, so that our proxy server only sees TLS traffic. Read more about the threat model for each scenario [here](https://blog.whiteout.io/2014/10/17/webmail-and-open-source/).
 
 ### What encryption is used?
 
