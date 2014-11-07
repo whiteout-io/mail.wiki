@@ -14,7 +14,7 @@ Whiteout provides genuine end-to-end encryption. When you compose a message the 
 
 The Whiteout Mail app encrypts your message body and all attachments. We do not encrypt metadata, especially sender and recipient name and address, and the subject line. This is not part of the OpenPGP standard that our application implements.
 
-When signing in to an email account, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data. Learn more about the threat model for this approach [here](https://blog.whiteout.io/2014/10/17/webmail-and-open-source/).
+When signing in to your email account, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data.
 
 ### What encryption is used?
 
@@ -22,7 +22,11 @@ The encryption is based on the OpenPGP standard and uses well-known and widely a
 
 ### Is browser-based security really possible?
 
-The Whiteout Mail app runs on your computer, not on a server. It is deployed to your computer as a fully packaged application, in the case of the Chrome browser as a [Chrome Packaged App](https://developer.chrome.com/apps/about_apps.html).
+The recommended way is to install the Whiteout Mail app on your computer. It is deployed to your computer as a signed packaged application, in the case of the Chrome browser as a [Chrome Packaged App](https://developer.chrome.com/apps/about_apps.html).
+
+The application can also be used in the browser as a webmail client. **Note that this mode of operation does not protect users against active attacks from Whiteout Networks, e.g. should we receive a subpoena for a specific user. But it will protect users against passive attacks, like dragnet surveillance and wiretapping of government agencies.**
+
+We think it's important that users are able to make an informed decision about how much convenience they want to give up for security. If you're a concerned citizen and don't want too much hassle to protect your email privacy, this might be the right mode for you. Just open your favorite web browser and navigate to [mail.whiteout.io](https://mail.whiteout.io).
 
 ### How do I know that this is secure?
 
