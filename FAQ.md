@@ -10,11 +10,13 @@ You can see a list of known problems [here](https://github.com/whiteout-io/mail-
 
 Whiteout provides genuine end-to-end encryption. When you compose a message the data is encrypted with your private key before they leave your computer. We do not have this key and can not read your messages.
 
+### Is my password secure?
+
+When signing in to your email account via IMAP, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data.
+
 ### What exactly is encrypted?
 
 The Whiteout Mail app encrypts your message body and all attachments. We do not encrypt metadata, especially sender and recipient name and address, and the subject line. This is not part of the OpenPGP standard that our application implements.
-
-When signing in to your email account, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data.
 
 ### What encryption is used?
 
