@@ -4,15 +4,29 @@ Please send us your comments and ideas. We want to hear from you. Please send to
 
 You can see a list of known problems [here](https://github.com/whiteout-io/mail-html5/issues).
 
+
+## Email Account Login
+
+Whiteout Mail provides two options to login to your email account. If you're logging into a Google Account, you can use OAuth login which allows you to sign in with your platform's existing account. You can also just use a standard password login if you wish.
+
+### Is my password secure?
+When signing in to your email account via IMAP, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data.
+
+### How does *sign in with Google* work?
+Google offers OAuth sign in, which is more secure and allows users to choose an account that they are already signed into on their device. This works differently depending on which device you're on:
+
+#### Chrome App (Mac, Windows, Chromebooks)
+If you're using the Chrome App, you need to sign into Chrome with the Google account that you intend to use with Whiteout Mail. If you have multiple Google accounts, you can sign into Chrome with all of them, but you need to start the Chrome App from the account you wish to use. More information can be found [here](https://www.google.com/intl/en/chrome/browser/signin.html).
+
+#### Android or iOS
+You can use Whiteout Mail with any existing Google Account already set up on an Android or iOS device. Just choose the account that you wish to use from the native account picker.
+
+
 ## Encryption and Security
 
 ### Where is the data encrypted and decrypted?
 
 Whiteout provides genuine end-to-end encryption. When you compose a message the data is encrypted with your private key before they leave your computer. We do not have this key and can not read your messages.
-
-### Is my password secure?
-
-When signing in to your email account via IMAP, the client creates a TLS connection to the mail server to protect your password and messages in transit. When using the webmail client the IMAP traffic is proxied over the web server, but the connection is still encrypted end-to-end using [JavaScript encryption](https://github.com/digitalbazaar/forge), so that our proxy cannot read any data.
 
 ### What exactly is encrypted?
 
@@ -61,6 +75,7 @@ If you forgot your passphrase, you can reset your key [here](https://whiteout.io
 ### How is this different from OpenPGP?
 
 It isn’t. This is standard OpenPGP with the cryptography provided by the OpenPGP.js library used in many products and projects. Our development is focused on packaging this technology in an application that is very easy to use and that runs on desktop computers, tablets, and smartphones.
+
 
 ## Status and Roadmap
 
