@@ -16,7 +16,7 @@ When signing in to your email account via IMAP, the client creates a TLS connect
 Google offers OAuth sign in, which is more secure and allows users to choose an account that they are already signed into on their device. This works differently depending on which device you're on:
 
 #### Chrome App (Mac, Windows, Chromebooks)
-If you're using the Chrome App, you need to sign into Chrome with the Google account that you intend to use with Whiteout Mail. If you have multiple Google accounts, you can sign into Chrome with all of them, but you need to start the Chrome App from the account you wish to use. More information can be found [here](https://www.google.com/intl/en/chrome/browser/signin.html).
+If you're using the Chrome App, you need to sign into Chrome with the Google account that you intend to use with Whiteout Mail. If you have multiple Google accounts, you can sign into Chrome with all of them, but you need to start the Chrome App from the account you wish to use. More information can be found [here](https://support.google.com/chrome/answer/185277?hl=en).
 
 #### Android or iOS
 You can use Whiteout Mail with any existing Google Account already set up on an Android or iOS device. Just choose the account that you wish to use from the native account picker.
