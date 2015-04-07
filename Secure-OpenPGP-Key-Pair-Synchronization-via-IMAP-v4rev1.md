@@ -71,11 +71,9 @@ It is REQUIRED to use the PGP Key ID in the Message-Id MIME header in the format
     Content-Type: application/x.encrypted-pgp-key; charset=us-ascii
     Content-Transfer-Encoding: base64
 
-
-
 ## References
 
-**Normative References**
+### Normative References
 
 **[KEYWORDS]** Key words for use in RFCs to Indicate Requirement Levels, RFC 2119, https://tools.ietf.org/html/rfc2119 
 
