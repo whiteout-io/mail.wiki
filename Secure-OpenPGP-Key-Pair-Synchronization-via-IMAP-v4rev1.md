@@ -36,8 +36,6 @@ The protocol assumes a potentially malicious provider that will exploit weakness
 
 It is RECOMMENDED that the authentication mechanism in place by the provider is at least password-based, preferably Multi Factor Authentication or stronger.
 
-
-
 ## Key encryption/decryption
 
 [OPENPGP] introduces various String-to-Key (S2K) transforms in section 3.7.1.3 to derive a symmetric key used to encrypt the private key packets, but they suffer the disadvantage of not integrity protecting the public key packets. This protocol overcomes this weakness by wrapping the complete private key ASCII armor, encrypted with a key derived from a high-entropy alphanumeric passphrase.
@@ -54,29 +52,12 @@ This section describes the binary structure of a packet. Each packet MUST contai
 
 Version 1 packets use PBKDF2-SHA256 (10000 iterations, random salt) for key derivation and AES-256-GCM to encrypt the private key. The structure of a version 1 packet is as follows:
 
-Offset [Byte]
-Length [Byte]
-Value
-Comment
-0
-1
-0x01
-Version Information
-1
-32
-
-
-Salt
-33
-12
-
-
-Initialization Vector
-45
-unbounded
-
-
-Encrypted Private Key
+| Offset [Byte] | Length [Byte] | Value | Comment |
+| ------------- |:-------------:| -----:| -----:|
+| 0 | 1 | 0x01 | Version Information |
+| 1 | 32 | | Salt |
+| 33 | 12 | | Initialization Vector |
+| 45 | unbounded | | Encrypted Private Key |
 
 
 
@@ -113,4 +94,3 @@ Normative References
 Informative References
 
 [JOHNNY] Why Johnny Can’t Encrypt: A Usability Evaluation of PGP 5.0, http://www.gaudior.net/alma/johnny.pdf 
-
