@@ -1,8 +1,8 @@
-### Abstract
+## Abstract
 
 This document describes a proposal for a lightweight, secure mechanism to distribute an OpenPGP key pair to multiple OpenPGP-enabled Mail User Agents using the Internet Message Access Protocol Version 4rev1.
 
-### Introduction
+## Introduction
 
 When the OpenPGP standard was created, encrypted emails were mainly handled on a single workstation, where the user’s key pair was stored. In a multi-device environment, where the need to access secure emails is no longer limited to a single workstation, it is mandatory that the user's data be available on all devices at all times. Studies like [JOHHNY] have shown that placing the burden of key management on the user is demanding to the point of unintentionally compromising the keys and improvements have only been made through automated public key lookup, but not for the private key.
 
@@ -12,7 +12,7 @@ It is not apparent that the OpenPGP mechanism will be replaced by another means 
 
 IMAP v4rev1 as a ubiquitous, time-tested means of transportation to multiple devices with existing authentication mechanisms in place provides the stable and most universally available underpinning for a synchronization mechanism. This proposed key synchronization protocol builds on IMAP v4rev1 to distribute the OpenPGP private key.
 
-### Conventions Used in This Document
+## Conventions Used in This Document
 
 "Conventions" are basic principles or procedures.  Document conventions are noted in this section.
 
@@ -28,7 +28,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 Characters are 7-bit US-ASCII unless otherwise specified.
 
-### Security considerations
+## Security considerations
 
 This protocol covers the creation and reading of encrypted private keys. The deletion is out of scope: Apart from being easily handled by the user on their own and thus without need for further specification, deletion is also subject to the provider’s data retention policy. 
 
@@ -59,9 +59,6 @@ Version 1 packets use PBKDF2-SHA256 (10000 iterations, random salt) for key deri
 | 33 | 12 | | Initialization Vector |
 | 45 | unbounded | | Encrypted Private Key |
 
-
-
-
 ## Storage on IMAP
 
 It is REQUIRED that the key is stored in an easily identifiable IMAP folder. The folder name MUST consist of US-ASCII characters. The folder name SHOULD be “openpgp_keys”. The folder MUST NOT be used to store anything else beside private keys by this method.
@@ -77,20 +74,21 @@ It is REQUIRED to use the PGP Key ID in the Message-Id MIME header in the format
 
 
 ## References
-Normative References
 
-[KEYWORDS] Key words for use in RFCs to Indicate Requirement Levels, RFC 2119, https://tools.ietf.org/html/rfc2119 
+**Normative References**
 
-[OPENPGP] OpenPGP Message Format, RFC 4880, https://tools.ietf.org/html/rfc4880 
+**[KEYWORDS]** Key words for use in RFCs to Indicate Requirement Levels, RFC 2119, https://tools.ietf.org/html/rfc2119 
 
-[IMAP4] Internet Message Access Protocol, Version 4rev1, RFC 3501, https://tools.ietf.org/html/rfc3501 
+**[OPENPGP]** OpenPGP Message Format, RFC 4880, https://tools.ietf.org/html/rfc4880 
 
-[MIME] Multipurpose Internet Mail Extensions Part One, RFC 1521, https://tools.ietf.org/html/rfc1521 
+**[IMAP4]** Internet Message Access Protocol, Version 4rev1, RFC 3501, https://tools.ietf.org/html/rfc3501 
 
-[MIMESEC] MIME Security with OpenPGP, RFC 3156, https://tools.ietf.org/html/rfc3156
+**[MIME]** Multipurpose Internet Mail Extensions Part One, RFC 1521, https://tools.ietf.org/html/rfc1521 
 
-[MSGID] Content-ID and Message-ID Uniform Resource Locators, RFC 2111, http://tools.ietf.org/html/rfc2111
+**[MIMESEC]** MIME Security with OpenPGP, RFC 3156, https://tools.ietf.org/html/rfc3156
 
-Informative References
+**[MSGID]** Content-ID and Message-ID Uniform Resource Locators, RFC 2111, http://tools.ietf.org/html/rfc2111
 
-[JOHNNY] Why Johnny Can’t Encrypt: A Usability Evaluation of PGP 5.0, http://www.gaudior.net/alma/johnny.pdf 
+### Informative References
+
+**[JOHNNY]** Why Johnny Can’t Encrypt: A Usability Evaluation of PGP 5.0, http://www.gaudior.net/alma/johnny.pdf 
