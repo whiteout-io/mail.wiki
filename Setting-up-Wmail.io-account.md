@@ -2,7 +2,7 @@ This tutorial walks you through to create a wmail.io account (assuming you have 
 
 ### Step 1.
 
-Either open [mail.whiteout.io](https://mail.whiteout.io) in your browser or the Whiteout application. Click on the "Whiteout Mailbox" link in the bottom of the page to register for a new wmail.io account instead of using an existing e-mail address
+Either open [mail.whiteout.io](https://mail.whiteout.io) in your browser or the [Whiteout application](https://whiteout.io/#product). Click on the "Whiteout Mailbox" link in the bottom of the page to register for a new wmail.io account instead of using an existing e-mail address
 
 ![](https://cldup.com/iBLEBaLmNN.png)
 
