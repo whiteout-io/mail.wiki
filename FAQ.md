@@ -81,15 +81,15 @@ It isn’t. This is standard OpenPGP with the cryptography provided by the OpenP
 
 ### Is it safe to use for critical content?
 
-At this time this is “beta” quality. Yes, we have been using it ourselves for a while and everything seems to work and, yes, we have done multiple security audits. But for the time being you may want to think twice before using it for really sensitive content.
+Yes. The Whiteout Mail client has been audited several times by noted security expert [Cure53](https://cure53.de/) and is now available as a stable release.
 
 ### Which desktop operating systems and browser platforms will you support and when?
 
-We support the stable version of Chrome running on Windows, Mac OS X, Android, and on Chromebooks. We also support Safari, Firefox and IE 11. But Chrome is definitely recommended since it's the first browser to offer native WebCrypto apis.
+We support the stable version of Chrome running on Windows, Mac OS X, Linux, and on Chromebooks. We also support Safari, Firefox and IE 11. But Chrome is definitely recommended since it's the first browser to offer native WebCrypto apis.
 
 ### Which mobile platforms will you support and when?
 
-We are working on packaging the Whiteout Mail app for the popular mobile platforms including Android, iOS, Windows Phone, Windows Tablets and Firefox OS.
+We currently package the Whiteout Mail client for Android and iOS. Windows Phone, Windows Tablets and Firefox OS support is planned for later this year.
 
 ## Troubleshooting
 
@@ -101,7 +101,7 @@ You've seen this error when you tried to set up Whiteout Mail despite being offl
 
 ### What does "We could not establish a connection to (...). Please check the server settings!" mean?
 
-This error occurrs when we can't talk to the server you have specified in the settings. There may be a multitude of reasons for this. The most popular ones are:
+This error occurs when we can't talk to the server you have specified in the settings. There may be a multitude of reasons for this. The most popular ones are:
 
 * The server settings are incorrect. Please re-check the host and port.
 * You are behind a (corporate) firewall that is configured to block certain types of connections. In this case, please talk to your network administrator.
