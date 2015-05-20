@@ -46,30 +46,21 @@ The structure of the binary output (“packet”) will be explained in the follo
 
 ## Packet Structure
 
-This section describes the binary structure of a packet. Each packet MUST contain a version number indicated by the first byte. Everything after the first byte depends on the version being used.
+This section describes the structure of a packet. The packet is a standard Symmetric-Key Encrypted OpenPGP Message described in [OPENPGP] section 3.7.2.2 in which the high-entropy alphanumeric string described above is used as a passphrase.
 
-### Packet Structure Version 1
-
-Version 1 packets use PBKDF2-SHA256 (10000 iterations, random salt) for key derivation and AES-256-GCM to encrypt the private key. The structure of a version 1 packet is as follows:
-
-| Offset [Byte] | Length [Byte] | Value | Comment |
-| ------------- |:-------------:| -----:| -----:|
-| 0 | 1 | 0x01 | Version Information |
-| 1 | 32 | | Salt |
-| 33 | 12 | | Initialization Vector |
-| 45 | unbounded | | Encrypted Private Key |
+The client MUST support SHA-256 as the hash function for S2K conversion and AES-256 as the symmetric cipher as these are the recommended defaults for this specification.
 
 ## Storage on IMAP
 
 It is REQUIRED that the key is stored in an easily identifiable IMAP folder. The folder name MUST consist of US-ASCII characters. The folder name SHOULD be “openpgp_keys”. The folder MUST NOT be used to store anything else beside private keys by this method.
 
-The message MUST consist of a single MIME node of type application/x.encrypted-pgp-key. For compatibility reasons, it is REQUIRED to use base64 content transfer encoding with us-ascii charset. All line endings MUST be normalized to \r\n.
+The message MUST consist of a single MIME node of type application/x.encrypted-pgp-key. For compatibility reasons, it is REQUIRED to use 7bit content transfer encoding with us-ascii charset. All line endings MUST be normalized to \r\n.
 
 It is REQUIRED to use the PGP Key ID in the Message-Id MIME header in the format <[KEY ID]@[HOSTNAME]>.
 
     Message-Id: <[KEY ID]@[HOSTNAME]>
     Content-Type: application/x.encrypted-pgp-key; charset=us-ascii
-    Content-Transfer-Encoding: base64
+    Content-Transfer-Encoding: 7bit
 
 ## References
 
