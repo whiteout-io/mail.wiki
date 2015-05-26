@@ -2,7 +2,7 @@ This guide shows how to export an existing key from GPGTools GPG Keychain and im
 
 ### Step 1. Export key
 
-Select your key in GPG Keychain application, right click on the key and select "Export"
+Select your key in the GPG Keychain application, right click on it and select "Export"
 
 ![](https://cldup.com/qQBmWzgg1U.png)
 
