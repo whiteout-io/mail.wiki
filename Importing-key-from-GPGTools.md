@@ -1,4 +1,5 @@
-This guide 
+This guide shows how to export an existing key from GPGTools GPG Keychain and import the exported key to the Whiteout application.
+
 ### Step 1. Export key
 
 Select your key in GPG Keychain application, right click on the key and select "Export"
