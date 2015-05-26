@@ -17,3 +17,5 @@ Make sure that "Include secret key in exported file" checkbox is checked (otherw
 In the Whiteout application, when prompted for generating a new key, click on the "Or import an existing key" link instead. Next select the previously exported key file from the disk, enter the password for the key (if any) and click "Import"
 
 ![](https://cldup.com/SYQhNjOvrD.png)
+
+From this point onwards you should be able to continue the standard flow of setting up the application
