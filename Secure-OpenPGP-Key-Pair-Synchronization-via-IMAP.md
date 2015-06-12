@@ -48,8 +48,6 @@ The structure of the binary output (“packet”) will be explained in the follo
 
 This section describes the structure of a packet. The packet is a standard Symmetric-Key Encrypted OpenPGP Message described in [OPENPGP] section 3.7.2.2 in which the high-entropy alphanumeric string described above is used as a passphrase.
 
-The client MUST support SHA-256 as the hash function for S2K conversion and AES-256 as the symmetric cipher as these are the recommended defaults for this specification.
-
 ### Packet Structure Version 1
 
 Version 1 packets use SHA-256 as the hash function for S2K conversion and AES-256 as the symmetric cipher. The structure for version 1 is as follows:
