@@ -52,13 +52,13 @@ This section describes the structure of a packet. The packet is a standard Symme
 
 Version 1 packets use SHA-256 as the hash function for S2K conversion and AES-256 as the symmetric cipher. The structure for version 1 is as follows:
 
-1. literal data packet (contains the version number as well as any vendor specific attributes line-by-line):
+* literal data packet (contains the version number as well as any vendor specific attributes line-by-line):
 ````
 Version: 1
 Vendor-specific: xyz
 ````
 
-2. private key packets
+* private key packets
 
 ## Storage on IMAP
 
