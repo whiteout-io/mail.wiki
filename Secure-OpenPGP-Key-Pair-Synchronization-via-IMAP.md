@@ -58,7 +58,7 @@ Version: 1
 Vendor-specific: xyz
 ````
 
-* private key packets
+* private key packets (including all subkey packets)
 
 ## Storage on IMAP
 
